@@ -1,1 +1,1 @@
-Welcome to the shflags wiki!
+Welcome to the shFlags wiki!
