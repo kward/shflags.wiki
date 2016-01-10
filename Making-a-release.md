@@ -1,12 +1,6 @@
-_**This document was written back when periodic releases of shFlags were made for http://code.google.com/. With the move to GitHub, this doesn't make much sense anymore, but I'd like to keep the document around for posterity.**_
-
-Making a release
-================
-
 For these steps, it is assumed we are working with release 1.0.0.
 
 Steps:
-
 - Write release notes.
 - Update version.
 - Finish change log.
@@ -17,17 +11,13 @@ Steps:
 - Create hashes for the tarball and sign with `gpg`.
 - Update website.
 
-Write Release Notes
--------------------
-
-This should be pretty self explanatory. Use one of the release notes from a
-previous release as an example.
+# Write Release Notes
+This should be pretty self explanatory. Use one of the release notes from a previous release as an example.
 
 Update Version
 --------------
 
-Edit `src/shflags` and change the version number in the `FLAGS_VERSION`
-variable.
+Edit `src/shflags` and change the version number in the `FLAGS_VERSION` variable.
 
 Finish Documentation
 --------------------
