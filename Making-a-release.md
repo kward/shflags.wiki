@@ -11,96 +11,27 @@ Steps:
 - Create hashes for the tarball and sign with `gpg`.
 - Update website.
 
-# Write Release Notes
+## Write Release Notes
 This should be pretty self explanatory. Use one of the release notes from a previous release as an example.
 
-Update Version
---------------
-
+## Update Version
 Edit `src/shflags` and change the version number in the `FLAGS_VERSION` variable.
 
-Finish Documentation
---------------------
-
+## Finish Documentation
 Make sure that any remaining changes get put into the `CHANGES-X.X.txt` file.
 
-Finish writing the `RELEASE_NOTES-X.X.X.txt`. Once it is finished, run it
-through the `fmt` command to make it pretty. (This assumes the lines weren't
-already wrapped at 80 chars when the file was edited.)
+Finish writing the `RELEASE_NOTES-X.X.X.txt`. Once it is finished, run it through the `fmt` command to make it pretty. (This assumes the lines weren't already wrapped at 80 chars when the file was edited.)
 
 ```sh
-$ fmt -w 80 RELEASE_NOTES-2.0.0.txt >RELEASE_NOTES-2.0.0.txt.new
-$ mv RELEASE_NOTES-2.0.0.txt.new RELEASE_NOTES-2.0.0.txt
+$ fmt -w 80 RELEASE_NOTES-1.0.0.txt >RELEASE_NOTES-1.0.0.txt.new
+$ mv RELEASE_NOTES-1.0.0.txt.new RELEASE_NOTES-1.0.0.txt
 ```
 
-We want to have an up-to-date version of the documentation in the release, so
-we'd better build it.
+## Check in all the code
+This step is pretty self-explanatory.
 
-```sh
-$ pwd
-.../shflags/source/1.0
-$ rst2html --stylesheet-path=doc/rst2html.css README.txt >README.html
-```
+# Create a release
+https://github.com/kward/shflags/releases > Draft a new release
 
-Check In All the Code
----------------------
-
-This step is pretty self-explainatory
-
-```sh
-$ pwd
-.../shflags/source/1.0
-$ svn ci -m "finalizing 1.0.0 release"
-```
-
-Tag the Release
----------------
-
-```sh
-$ cd ..
-$ pwd
-.../shflags/source
-$ ls
-1.0
-$ svn cp -m "Release 1.0.0" 1.0 https://shflags.googlecode.com/svn/tags/1.0.0
-```
-
-Export the Release
-------------------
-
-```sh
-$ cd ../builds
-$ pwd
-.../shflags/builds
-$ svn export https://shflags.googlecode.com/svn/tags/1.0.0 shflags-1.0.0
-```
-
-Create the tarball
-------------------
-
-```sh
-$ tar cfz ../releases/shflags-1.0.0.tgz shflags-1.0.0
-```
-
-Sign the tarball with gpg
--------------------------
-
-```sh
-$ cd ../releases
-$ gpg --default-key kate.ward@forestent.com --detach-sign shflags-1.0.0.tgz
-```
-
-Post the release
-----------------
-
-To post the release, the ProjectInfo page needs to be updated with the release
-info (release, date, and MD5), and the release with GPG signature needs to
-uploaded.
-
-Appendix
-========
-
-Related Documentation
----------------------
-
-google-gflags (http://code.google.com/p/google-gflags/)
+- Version number: vX.X.X
+- Release name: shFlags X.X.X
