@@ -53,7 +53,7 @@ Release | Date
 # Miscellaneous
 
 ## Licensing
-shFlags is licensed under the GNU [Lesser General Public License](http://www.gnu.org/licenses/lgpl.html) (LGPL). The contents and copyright of this site and all provided source code are owned by [Kate Ward](https://www.linkedin.com/in/kate-ward-1119b9/).
+shFlags is licensed under [Apache v2.0](http://www.apache.org/licenses/LICENSE-2.0). The contents and copyright of this site and all provided source code are owned by [Kate Ward](https://www.linkedin.com/in/kate-ward-1119b9/).
 
 ## Full disclosure
 Although I am currently an employee of Google Switzerland, the shflags port of gflags is not meant to reflect in any way on the work I do for Google, nor is this a work product of Google. This software is not supported or endorsed by Google, and they should not be contacted for any problems you encounter with this product.
