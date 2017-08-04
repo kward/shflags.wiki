@@ -27,22 +27,24 @@ Development and testing of shFlags was done by [Kate Ward](mailto:kate.ward@fore
 
 # Downloading
 
-The most recent code is always available on [GitHub](https://github.com/kward/shflags).
-
-All releases are available on [Google Drive](https://drive.google.com/drive/folders/0ByKA2wk6evRKTUlzeEFHMWkyQkk?usp=sharing).
-
 ## Recent releases
+
+Recent releases are available at https://github.com/kward/shflags/releases.
+
+The most recent code is always available on [GitHub](https://github.com/kward/shflags). 
 
 Release | Date
 ------- | ----
+[1.2.0](https://github.com/kward/shflags/archive/v1.2.0.tar.gz) | Sat Jan 10 2016
 [1.0.3](https://drive.google.com/open?id=0ByKA2wk6evRKdk9oTmxlSGpoekk) | Sat May 10 2009
 
 ## All releases
 
-1.0.x and 1.2.x (future) release series are stable releases. The 1.1.x (skipped) and 1.3.x (future) release series are development releases.
+The 1.0.x and 1.2.x release series are stable releases. The 1.1.x (skipped) and 1.3.x (future) release series are development releases.
 
 Release | Date
 ------- | ----
+[1.2.0](https://github.com/kward/shflags/archive/v1.2.0.tar.gz) | Sat Jan 10 2016
 [1.0.3](https://drive.google.com/open?id=0ByKA2wk6evRKdk9oTmxlSGpoekk) | Sat May 10 2009
 [1.0.2](https://drive.google.com/open?id=0ByKA2wk6evRKNXpOTnJQcmhjcDg) | Mon Nov 17 2008
 [1.0.1](https://drive.google.com/open?id=0ByKA2wk6evRKTW9GOUpXS0hiSEE) | Fri Jul 11 2008
