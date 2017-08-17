@@ -32,11 +32,11 @@ Development and testing of shFlags was done by [Kate Ward](mailto:kate.ward@fore
 
 Recent releases are available at https://github.com/kward/shflags/releases.
 
-The most recent code is always available on [GitHub](https://github.com/kward/shflags). 
+The most recent code is always available at https://github.com/kward/shflags.
 
 Release | Date
 ------- | ----
-[1.2.0](https://github.com/kward/shflags/archive/v1.2.0.tar.gz) | Sat Jan 10 2016
+[1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Thu Aug 17 2017
 [1.0.3](https://drive.google.com/open?id=0ByKA2wk6evRKdk9oTmxlSGpoekk) | Sat May 10 2009
 
 ## All releases
@@ -45,6 +45,7 @@ The 1.0.x and 1.2.x release series are stable releases. The 1.1.x (skipped) and 
 
 Release | Date
 ------- | ----
+[1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Thu Aug 17 2017
 [1.2.0](https://github.com/kward/shflags/releases/tag/v1.2.0) | Sat Jan 10 2016
 [1.0.3](https://github.com/kward/shflags/releases/tag/1.0.3) | Sat May 10 2009
 [1.0.2](https://github.com/kward/shflags/releases/tag/1.0.2) | Mon Nov 17 2008
