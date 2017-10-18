@@ -1,37 +1,55 @@
-For these steps, it is assumed we are working with release 1.0.0.
+For these steps, it is assumed we are working with release 1.2.2.
 
 Steps:
 - Write release notes.
 - Update version.
-- Finish change log.
-- Check all the code in.
+- Finish documentation.
+- Insure everything is checked in.
 - Tag the release.
-- Export the release.
-- Create tarball.
+- Create the release.
 - Create hashes for the tarball and sign with `gpg`.
 - Update website.
 
-## Write Release Notes
+## Write release notes
 This should be pretty self explanatory. Use one of the release notes from a previous release as an example.
 
-## Update Version
-Edit `src/shflags` and change the version number in the `FLAGS_VERSION` variable.
+## Update version
+Edit `shflags` and change the version number in the `FLAGS_VERSION` variable.
 
-## Finish Documentation
-Make sure that any remaining changes get put into the `CHANGES-X.X.txt` file.
+## Finish documentation
+Flesh out any remaining changes in the `doc/CHANGES-X.Y.md` file, and finish writing the `doc/RELEASE_NOTES-X.Y.Z.md`.
 
-Finish writing the `RELEASE_NOTES-X.X.X.txt`. Once it is finished, run it through the `fmt` command to make it pretty. (This assumes the lines weren't already wrapped at 80 chars when the file was edited.)
+## Insure everything is checked in
+Don't leave anything behind. In the example below, not all the changes were pushed upstream.
 
-```sh
-$ fmt -w 80 RELEASE_NOTES-1.0.0.txt >RELEASE_NOTES-1.0.0.txt.new
-$ mv RELEASE_NOTES-1.0.0.txt.new RELEASE_NOTES-1.0.0.txt
+```console
+$ git stat
+On branch master
+Your branch is ahead of 'origin/master' by 2 commits.
+  (use "git push" to publish your local commits)
+nothing to commit, working tree clean
 ```
 
-## Check in all the code
-This step is pretty self-explanatory.
+## Tag the release
+Create a signed tag in the local repository.
 
-# Create a release
+```console
+$ git tag -s v1.2.2 -m 'Signed 1.2.2 tag.'
+$ git tag -l "v1.2.*"
+v1.2.0
+v1.2.1
+v1.2.2
+```
+
+Push the tag to the origin.
+
+```console
+$ git push origin --tags
+```
+
+## Create a release
 https://github.com/kward/shflags/releases > Draft a new release
 
-- Version number: vX.X.X
-- Release name: shFlags X.X.X
+- Tag version: v1.2.2
+- Release title: shFlags 1.2.2
+- Description: take some highlights from the release notes.
