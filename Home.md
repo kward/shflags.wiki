@@ -10,19 +10,19 @@ shFlags is a Unix shell library to simplify the handling of command-line flags.
 ## Tested Operating Systems
 
   * Linux - [Ubuntu](http://ubuntu.com/) 16.04 LTS, 14.04 LTS
-  * [MacOS](http://www.apple.com/macosx/) 10.12
+  * [MacOS](http://www.apple.com/macosx/) 10.13 (High Sierra), 10.12 (Sierra)
 
 ## Tested Shells
 
 Command | Description
 ------- | -----------
-`ash` | [Ash](https://busybox.net/downloads/BusyBox.html) (BusyBox ash shell)
-`bash` | [BASH](http://www.gnu.org/software/bash/) (GNU Bourne Again SHell)
-`dash` | [DASH](http://gondor.apana.org.au/~herbert/dash/)
-`ksh` | [Korn Shell](http://www.kornshell.com/)
+`ash`   | [Ash](https://busybox.net/downloads/BusyBox.html) (BusyBox ash shell)
+`bash`  | [BASH](http://www.gnu.org/software/bash/) (GNU Bourne Again SHell)
+`dash`  | [DASH](http://gondor.apana.org.au/~herbert/dash/)
+`ksh`   | [Korn Shell](http://www.kornshell.com/)
 `pdksh` | [pdksh](http://web.cs.mun.ca/~michael/pdksh/) (the Public Domain Korn Shell)
-`sh` | Bourne Shell
-`zsh` | [Zsh](http://www.zsh.org/)
+`sh`    | Bourne Shell
+`zsh`   | [Zsh](http://www.zsh.org/)
 
 Development and testing of shFlags was done by [Kate Ward](mailto:kate.ward@forestent.com). See http://forestent.com/ for more info.
 
