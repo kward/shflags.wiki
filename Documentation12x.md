@@ -1,5 +1,3 @@
-# Documentation shFlags 1.2.x.
-
 # Introduction
 This is the documentation for the shFlags 1.2.x release series.
 
@@ -32,7 +30,7 @@ _Don't forget to make the script executable with `chmod +x`._
 
 Go ahead and give the script a run.
 
-```sh
+```console
 $ ./hello_world.sh
 Hello, world!
 ```
@@ -79,7 +77,7 @@ Now that we have accepted parsed all our flags, we can make use of the results. 
 
 Let's give the script another go, this time passing '`-n Kate`' on the command-line.
 
-```sh
+```console
 $ ./hello_world.sh -n Kate
 Hello, Kate!
 ```
@@ -88,7 +86,7 @@ This time around, the `FLAGS_name` variable was defined with the value 'Kate' as
 
 What about spaces in the flag value? Give it a try! _(Note: this requires the enhanced version of `getopt` at this time)_
 
-```sh
+```console
 $ ./hello_world.sh --name 'Kate Ward'
 Hello, Kate Ward!
 ```
@@ -97,7 +95,7 @@ Hello, Kate Ward!
 
 What happens if you can't remember the command-line flags you have defined, and what to find that out? Try passing the `-h` flag (or `--help`).
 
-```sh
+```console
 $ ./hello_world.sh -h
 USAGE: ./hello_world.sh [flags] args
 flags:
@@ -178,8 +176,7 @@ debug() {
   [ ${FLAGS_debug} -eq ${FLAGS_TRUE} ] && echo "DEBUG: $@" >&2
 }
 
-main()
-{
+main() {
   debug 'debug mode enabled'
   echo 'something interesting'
 }
@@ -206,8 +203,7 @@ write_date() { date >"$1"; }
 DEFINE_boolean 'force' false 'force overwriting' 'f'
 FLAGS_HELP="USAGE: $0 [flags] filename"
 
-main()
-{
+main() {
   # check for filename
   if [ $# -eq 0 ]; then
     echo 'error: filename missing' >&2
@@ -236,7 +232,7 @@ main "$@"
 
 A test without a filename should fail (notice the custom usage definition line).
 
-```sh
+```console
 $ ./write_date.sh
 error: filename missing
 USAGE: ./write_date.sh [flags] filename
@@ -249,7 +245,7 @@ $ echo $?
 
 The first run should create the file just fine.
 
-```sh
+```console
 $ ./write_date.sh junk.dat
 $ cat junk.dat
 Thu Jun 26 23:06:34 IST 2008
@@ -257,7 +253,7 @@ Thu Jun 26 23:06:34 IST 2008
 
 The second run should fail with an error.
 
-```sh
+```console
 $ ./write_date.sh junk.dat
 warning: filename exists; not overwriting
 $ echo $?
@@ -266,7 +262,7 @@ $ echo $?
 
 The third run succeeds because we pass the `-f` flag.
 
-```sh
+```console
 $ ./write_date.sh -f junk.dat
 $ cat junk.dat
 Thu Jun 26 23:10:02 IST 2008
