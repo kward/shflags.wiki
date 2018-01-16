@@ -36,8 +36,8 @@ The most recent code is always available at https://github.com/kward/shflags.
 
 Release | Date
 ------- | ----
-[1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Thu Aug 17 2017
-[1.0.3](https://drive.google.com/open?id=0ByKA2wk6evRKdk9oTmxlSGpoekk) | Sat May 10 2009
+[1.2.2](https://github.com/kward/shflags/releases/tag/v1.2.2) | Oct 18 2017
+[1.0.3](https://drive.google.com/open?id=0ByKA2wk6evRKdk9oTmxlSGpoekk) | May 10 2009
 
 ## All releases
 
@@ -45,12 +45,13 @@ The 1.0.x and 1.2.x release series are stable releases. The 1.1.x (skipped) and 
 
 Release | Date
 ------- | ----
-[1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Thu Aug 17 2017
-[1.2.0](https://github.com/kward/shflags/releases/tag/v1.2.0) | Sat Jan 10 2016
-[1.0.3](https://github.com/kward/shflags/releases/tag/1.0.3) | Sat May 10 2009
-[1.0.2](https://github.com/kward/shflags/releases/tag/1.0.2) | Mon Nov 17 2008
-[1.0.1](https://github.com/kward/shflags/releases/tag/1.0.1) | Fri Jul 11 2008
-[1.0.0](https://github.com/kward/shflags/releases/tag/1.0.0) | Wed Jun 18 2008
+[1.2.2](https://github.com/kward/shflags/releases/tag/v1.2.2) | Oct 18 2017
+[1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Aug 17 2017
+[1.2.0](https://github.com/kward/shflags/releases/tag/v1.2.0) | Jan 10 2016
+[1.0.3](https://github.com/kward/shflags/releases/tag/1.0.3)  | May 10 2009
+[1.0.2](https://github.com/kward/shflags/releases/tag/1.0.2)  | Nov 17 2008
+[1.0.1](https://github.com/kward/shflags/releases/tag/1.0.1)  | Jul 11 2008
+[1.0.0](https://github.com/kward/shflags/releases/tag/1.0.0)  | Jun 18 2008
 
 # Miscellaneous
 
