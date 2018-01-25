@@ -10,7 +10,7 @@ shFlags is a Unix shell library to simplify the handling of command-line flags.
 ## Tested Operating Systems
 
   * Linux - [Ubuntu](http://ubuntu.com/) 16.04 LTS, 14.04 LTS
-  * [MacOS](http://www.apple.com/macosx/) 10.13 (High Sierra), 10.12 (Sierra)
+  * [macOS](http://www.apple.com/macosx/) 10.13 (High Sierra), 10.12 (Sierra)
 
 ## Tested Shells
 
