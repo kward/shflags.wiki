@@ -116,7 +116,7 @@ FLAGS "$@" || exit $?
 eval set -- "${FLAGS_ARGV}"
 ```
 
-The `FLAGS "$@" || exit $?` takes the command-line arguments `$@` in their unparsed form and passes them to the `FLAGS` function for processing. If `$*` had been used, any spaces in string arguments that were passed would be lost. The double-quotes surrounding the `$@` are also required to maintain the spaces in string arguments. If `FLAGS` returns with a failure (represented by `${FLAGS_ERROR}`) the script is exited with an exit code of 2.
+The `FLAGS "$@" || exit $?` takes the command-line arguments `$@` in their unparsed form and passes them to the `FLAGS` function for processing. If `$*` had been used, any spaces in string arguments that were passed would be lost (assuming a default `${IFS}` value of <space><tab><newline>). The double-quotes surrounding the `$@` are also required to maintain the spaces in string arguments. If `FLAGS` returns with a failure (represented by `${FLAGS_ERROR}`) the script is exited with an exit code of 2.
 
 The `eval set -- "${FLAGS_ARGV}` replaces the $1, $2, $@, etc. variables with the non-flag values so that your script can process them normally. This is typically useful when you want to pass some flags to your script to alter processing, but you still want to allow non-flag type options to be passed as well.
 
