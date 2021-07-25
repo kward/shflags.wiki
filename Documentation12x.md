@@ -6,7 +6,7 @@ At its core, shFlags is simply a library that you include into an existing shell
 # Quick Start
 Getting started with shFlags is quite easy. We'll start with the proverbial "Hello, world" application.
 
-Just a quick note before we start. All examples assume that the `shflags` library has been copied the current directory, and that the scripts listed here are also in the current directory. You are free to move the `shflags` library wherever you want as long as you remember to update the line that sources the library.
+Just a quick note before we start. All examples assume that the `shflags` library has been copied to the current directory, and that the scripts listed here are also in the current directory. You are free to move the `shflags` library wherever you want as long as you remember to update the line that sources the library.
 
 Example: `examples/hello_world.sh`
 ```sh
