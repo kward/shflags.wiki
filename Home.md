@@ -44,6 +44,7 @@ The 1.0.x and 1.2.x release series are stable releases. The 1.1.x series (skippe
 
 Release | Date
 ------- | ----
+[1.3.0](https://github.com/kward/shflags/releases/tag/v1.3.0) | Aug 24 2023
 [1.2.3](https://github.com/kward/shflags/releases/tag/v1.2.3) | Jan 25 2018
 [1.2.2](https://github.com/kward/shflags/releases/tag/v1.2.2) | Oct 18 2017
 [1.2.1](https://github.com/kward/shflags/releases/tag/v1.2.1) | Aug 17 2017
